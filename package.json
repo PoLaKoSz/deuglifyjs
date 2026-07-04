@@ -6,7 +6,9 @@
   "bin": {
     "deuglify": "./bin/deuglify.js"
   },
-  "scripts": {},
+  "scripts": {
+    "test": "jest"
+  },
   "author": "",
   "license": "ISC",
   "dependencies": {
@@ -21,5 +23,8 @@
   "bugs": {
     "url": "https://github.com/davidaq/deuglifyjs/issues"
   },
-  "homepage": "https://github.com/davidaq/deuglifyjs#readme"
+  "homepage": "https://github.com/davidaq/deuglifyjs#readme",
+  "devDependencies": {
+    "jest": "^21.2.1"
+  }
 }
